@@ -1,0 +1,9 @@
+from .start import router as start
+from .echo import router as echo
+from .user_registration import router as user_registration
+from .create_vacancy import router as create_vacancy
+from .create_resume import router as create_resume
+from .finder_view_vacancy import router as finder_view_vacancy
+from .edit_profile import router as edit_profile
+from .edit_vacancy import router as edit_vacancy
+from .edit_resume import router as edit_resume
